@@ -2,9 +2,9 @@
 
 ### Hi, I'm Jacob 🏔️
 
-PM who ships real products with AI agents. I plan, build and launch iOS apps, web apps, automations and browser games, with Claude Code as my pair.
+PM who ships real products with AI agents. I plan, build and launch iOS apps, web apps, automations and browser games.
 
-On X I write about what happens after the demo: payments, App Store reviews, cloud bills and security.
+On X I share the whole path: how I think a problem through before building, what breaks during development and how I fix it, and what happens after the demo: payments, App Store reviews, cloud bills and security.
 
 #### Featured
 
